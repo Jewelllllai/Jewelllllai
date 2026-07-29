@@ -192,7 +192,7 @@ and modern DevOps practices.
 
 <sub>
 
-  © 2026 Jewel Lai Ze Syn · All rights reserved ▸ <a href="https://jewel.dev">jewel.website</a>
+  © 2026 Jewel Lai Ze Syn · All rights reserved ▸ <a href="https://jewelllllai.website">jewelllllai.website</a>
 
 </sub>
 
