@@ -20,12 +20,31 @@ jewel@github:~$ whoami
 Final Year Computer Science Student
 Major in Data Science & Artificial Intelligence
 
-Software • AI • Cloud • DevOps
+Software • AI/ML • Cloud • DevOps • Data
 
 Currently exploring practical software engineering,
 cloud infrastructure, AI applications,
 and modern DevOps practices.
+
 ```
+---
+
+![](https://img.shields.io/badge/>_FEATURED_PROJECTS-F5F5F5?style=for-the-badge&logoColor=531E2B&color=F5F5F5)
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [**Intelligent Warehouse Management System**](https://jewelllllai.website/projects/intelligent-warehouse-management-system) | AI warehouse platform for an industry client: per-SKU demand forecasting, slotting, wave planning and a local-LLM assistant. | Laravel · React · FastAPI · XGBoost · Docker |
+| [**GoFly DevOps Pipeline**](https://jewelllllai.website/projects/gofly-cloud-devops-pipeline) | Cloud-native travel dashboard with multi-environment CI/CD on Azure. | GitHub Actions · Docker · Azure · Redis |
+| [**Cross-domain Plant Species Identification**](https://jewelllllai.website/projects/plant-species-identification) | Compositional zero-shot crop–disease identification on a frozen BioCLIP 2 encoder. | PyTorch · BioCLIP 2 · CLIP |
+| [**Automobile Big Data Analytics**](https://jewelllllai.website/projects/automobile-fuel-economy-databricks) | Databricks lakehouse pipeline with Delta Lake constraints, Spark ML and a published dashboard. | Databricks · PySpark · Delta Lake |
+| [**SmartPlant Sarawak**](https://jewelllllai.website/projects/smart-plants-sarawak-iot-app) | Biodiversity mobile app with ESP32 IoT plant monitoring and real-time alerts. | React Native · Firebase · ESP32 |
+
+<p align="center">
+<a href="https://jewelllllai.website/projects">
+<img src="https://img.shields.io/badge/See_all_projects-531E2B?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+</p>
+
 ---
 
 ![](https://img.shields.io/badge/>_TECH_STACK-F5F5F5?style=for-the-badge&logoColor=531E2B&color=F5F5F5)
@@ -61,6 +80,13 @@ and modern DevOps practices.
 <img src="https://img.shields.io/badge/Power%20BI-13273F?style=for-the-badge&logo=powerbi&logoColor=white"/>
 <img src="https://img.shields.io/badge/D3.js-13273F?style=for-the-badge&logo=d3dotjs&logoColor=white"/>
 <img src="https://img.shields.io/badge/KNIME-13273F?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/PyTorch-13273F?style=for-the-badge&logo=pytorch&logoColor=white"/>
+<img src="https://img.shields.io/badge/CLIP%20%2F%20BioCLIP-13273F?style=for-the-badge&logo=huggingface&logoColor=white"/>
+<img src="https://img.shields.io/badge/RAG-13273F?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Streamlit-13273F?style=for-the-badge&logo=streamlit&logoColor=white"/>
+<img src="https://img.shields.io/badge/Databricks-13273F?style=for-the-badge&logo=databricks&logoColor=white"/>
+<img src="https://img.shields.io/badge/Apache%20Spark-13273F?style=for-the-badge&logo=apachespark&logoColor=white"/>
+<img src="https://img.shields.io/badge/Delta%20Lake-13273F?style=for-the-badge"/>
 </p>
 
 ---
@@ -79,6 +105,7 @@ and modern DevOps practices.
 <img src="https://img.shields.io/badge/Vercel-531E2B?style=for-the-badge&logo=vercel&logoColor=white"/>
 <img src="https://img.shields.io/badge/Railway-531E2B?style=for-the-badge&logo=railway&logoColor=white"/>
 <img src="https://img.shields.io/badge/Render-531E2B?style=for-the-badge&logo=render&logoColor=white"/>
+<img src="https://img.shields.io/badge/Nginx-531E2B?style=for-the-badge&logo=nginx&logoColor=white"/>
 </p>
 
 ---
@@ -99,6 +126,11 @@ and modern DevOps practices.
 <img src="https://img.shields.io/badge/Flask-13273F?style=for-the-badge&logo=flask&logoColor=white"/>
 <img src="https://img.shields.io/badge/Firebase-13273F?style=for-the-badge&logo=firebase&logoColor=white"/>
 <img src="https://img.shields.io/badge/MongoDB-13273F?style=for-the-badge&logo=mongodb&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-13273F?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Redis-13273F?style=for-the-badge&logo=redis&logoColor=white"/>
+<img src="https://img.shields.io/badge/Vitest-13273F?style=for-the-badge&logo=vitest&logoColor=white"/>
+<img src="https://img.shields.io/badge/Postman-13273F?style=for-the-badge&logo=postman&logoColor=white"/>
+<img src="https://img.shields.io/badge/Arduino%20%2F%20ESP32-13273F?style=for-the-badge&logo=arduino&logoColor=white"/>
 </p>
 
 ---
@@ -152,7 +184,12 @@ and modern DevOps practices.
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Jewelllllai&bg_color=ffffff&color=531E2B&line=531E2B&point=C2B7AB&area=true&hide_border=true"/>
+<!-- Generated daily by .github/workflows/snake.yml into the "output" branch -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jewelllllai/Jewelllllai/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jewelllllai/Jewelllllai/output/github-snake.svg"/>
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Jewelllllai/Jewelllllai/output/github-snake.svg"/>
+</picture>
 
 </div>
 
